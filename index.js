@@ -4,7 +4,7 @@ module.exports = function SimpleVG(mod) {
 
 	mod.dispatch.addDefinition('C_COMPLETE_EXTRA_EVENT', 99, []);
 
-	mod.command.add('vg', () => {
+	mod.command.add('avg', () => {
 		enabled = !enabled;
 		mod.command.message(`Auto Vanguard is ${enabled ? 'en' : 'dis'}abled.`);
 	});

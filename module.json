@@ -1,13 +1,14 @@
 {
 	"disableAutoUpdate": false,
-	"name": "simple-vanguard-classic",
-	"author": "Dawn",
-	"version": "1.1",
-	"description": "A mod to automatically turn in Vanguard Initiative Requests upon completion.",
+	"name": "auto-vanguard",
+	"author": "Dawn, DTmaik",
+	"version": "1.2",
+	"description": "Automatically turns in finished Vanguard Requests and the Weekly Bonus. Command: avg",
 	"options": {
-		"cliName": "SimpleVG-Classic",
-		"guiName": "Simple Vanguard (Classic)"
+		"cliName": "Auto Vanguard",
+		"guiName": "Auto Vanguard"
 	},
-	"servers": ["https://raw.githubusercontent.com/KeeningDawn/simple-vanguard-classic/main/"],
-	"conflicts": ["vanguardian","auto-vanguard","npc-summoner"]
+	"servers": ["https://raw.githubusercontent.com/DTmaik/AutoVanguard/main/"],
+	"supportUrl": "https://github.com/DTmaik/AutoVanguard/issues",
+	"conflicts": ["vanguardian", "simple-vanguard-classic"]
 }

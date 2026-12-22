@@ -1,8 +1,8 @@
 {
 	"files": {
-		"index.js": "138d3d687a0faa1b12c9f46897ba5fca80ff31acc866d77a320ed805d7f89545",
-		"module.json": "e83e52d7e6bc3bda90305d7fc24fa97430b11882bd99cba90a8159de95b1d7e0",
-		"readme.md": "6f9dd23e3707772249def9ca0e8769de3cfef6043d8729c11b4100d6bfa2bc6e"
+		"README.md": "26fadb27c1e8e9369c3b4a56ff0cd80a17fbb70a5e37ea247e962d947fb1dafd",
+		"index.js": "044b8dab13a523e0d35d8986bbd4c7c98c9424270dae2ca26ee7b003653dec3e",
+		"module.json": "8867cc032a20f63c7994c002c8963ab19b64e6c5577534186486208c37946a9a"
 	},
 	"defs": {
 		"C_COMPLETE_DAILY_EVENT": 1,
