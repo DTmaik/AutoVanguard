@@ -1,6 +1,8 @@
 # Auto Vanguard
 
-Small TERA Toolbox mod that turns in finished Vanguard Requests and the Weekly Bonus for you.
+A TERA Toolbox mod for Classic TERA.
+
+Turns in finished Vanguard Requests and the Weekly Bonus for you.
 Requests finished inside a battleground are turned in as soon as you leave it.
 
 This is a fork of [Simple Vanguard (Classic)](https://github.com/KeeningDawn/simple-vanguard-classic) by Dawn.
